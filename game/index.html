@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASHFALL — Turn-Based Squad Tactics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="tactics-canvas" width="1280" height="720"></canvas>
+
+    <!-- Top Tactical HUD -->
+    <header id="top-hud" class="hud-bar hidden">
+      <div class="hud-left">
+        <span class="brand-tag">ASHFALL</span>
+        <span id="mission-title" class="mission-name">MISSION 1</span>
+        <span id="mission-obj" class="mission-obj">Eliminate all hostiles</span>
+      </div>
+      <div id="turn-order" class="turn-order"></div>
+      <div class="hud-right">
+        <span id="turn-counter" class="turn-badge">TURN 1</span>
+        <span id="score-counter" class="score-badge">SCORE 0</span>
+        <button id="btn-mute" class="icon-btn" title="Toggle Sound (U)">SFX ON</button>
+        <button id="btn-help" class="icon-btn" title="Controls (?)">?</button>
+      </div>
+    </header>
+
+    <!-- Left Squad Panel -->
+    <aside id="squad-panel" class="squad-panel hidden"></aside>
+
+    <!-- Right Tactical Inspector / Preview -->
+    <aside id="target-panel" class="target-panel hidden"></aside>
+
+    <!-- Bottom Action Bar -->
+    <footer id="action-bar" class="action-bar hidden">
+      <div id="action-buttons" class="action-buttons"></div>
+      <div class="action-end">
+        <button id="btn-end-turn" class="btn-end-turn" title="End Turn (Space)">
+          END TURN <kbd>SPACE</kbd>
+        </button>
+      </div>
+    </footer>
+
+    <!-- Combat Log Pill -->
+    <div id="combat-log" class="combat-log hidden"></div>
+
+    <!-- Modal / Screen Overlays (Title, Mission Select, Armory, End) -->
+    <div id="overlay-root" class="overlay-root"></div>
+  </div>
+
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
