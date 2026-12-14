@@ -1,8 +1,8 @@
 # ASHFALL
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--turn--based--tactics--game-ff6b2b?style=flat-square)](https://make.fun/c/best-turn-based-tactics-game-20261213-1600)
-[![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg?style=flat-square)](LICENSE)
-[![Zero Network](https://img.shields.io/badge/offline-zero%20network-38bdf8?style=flat-square)](#)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/jelogicid/ashfall/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/jelogicid/ashfall/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 **ASHFALL** is an original turn-based squad tactics game set in an ash-choked ruined city. Command a four-specialist fireteam across five sequential missions, using half/full cover, elevation, line-of-sight, and **OVERWATCH** reaction-fire cones to outmaneuver an intelligent enemy force.
 
